@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>일용할 양식-주문진편</title>
+  <style>
+    :root {
+      font: 17px/1.65 "Malgun Gothic", system-ui, sans-serif;
+      color: #3d2b21;
+      background: #fbf1e3;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; word-break: keep-all; overflow-wrap: anywhere; }
+    main { max-width: 58rem; margin: auto; padding: clamp(.75rem, 4vw, 1.75rem); }
+    header {
+      padding: clamp(1.3rem, 6vw, 2.7rem);
+      border-radius: 1.3rem;
+      background: linear-gradient(130deg, #542e21, #934c2d);
+      color: #fff9ef;
+    }
+    h1 { font-size: clamp(1.8rem, 6vw, 3rem); line-height: 1.2; margin: .2em 0; }
+    h2 { font-size: 1.45rem; margin: 0 0 .6rem; }
+    h3 { font-size: 1.15rem; margin: .2rem 0 .5rem; }
+    p { margin: .3rem 0 .65rem; }
+    p:last-child { margin-bottom: 0; }
+    nav { display: flex; gap: .45rem; flex-wrap: wrap; margin: .85rem 0; }
+    nav a, button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: .4rem .8rem;
+      border: 0;
+      border-radius: .65rem;
+      background: #793d26;
+      color: white;
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    button { cursor: pointer; }
+    a { color: #793d26; text-underline-offset: .16em; }
+    :focus-visible { outline: 3px solid #236858; outline-offset: 3px; }
+    section {
+      margin-bottom: .85rem;
+      padding: clamp(.9rem, 4vw, 1.4rem);
+      border: 1px solid #e9d1ba;
+      border-radius: 1.1rem;
+      background: #fffaf2;
+      scroll-margin-top: .75rem;
+    }
+    .grid { display: grid; gap: .7rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card, .pick { padding: .9rem; border: 1px solid #ead9c7; border-radius: .85rem; background: #fffdf8; }
+    .label { color: #793d26; font-size: .9rem; font-weight: 700; }
+    .note { color: #625145; font-size: .92rem; }
+    dl { margin: .6rem 0; }
+    dt { font-weight: 700; color: #793d26; }
+    dd { margin: 0 0 .5rem; }
+    .pick { margin-top: .85rem; }
+    fieldset { border: 0; margin: 0 0 .7rem; padding: 0; }
+    fieldset label {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      min-height: 44px;
+      padding: .3rem .45rem;
+    }
+    input[type="radio"] { width: 1.1rem; height: 1.1rem; flex: none; accent-color: #793d26; }
+    textarea {
+      display: block;
+      width: 100%;
+      padding: .55rem;
+      margin: .35rem 0 .6rem;
+      border: 1px solid #d5bca1;
+      border-radius: .55rem;
+      color: inherit;
+      background: #fffdf8;
+      font: inherit;
+    }
+    @media (max-width: 650px) { .grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>2026년 11월 30일(월) – 12월 1일(화)</p>
+      <h1>일용할 양식-주문진편</h1>
+      <p>월요일 저녁부터 화요일 점심까지</p>
+    </header>
+
+    <nav aria-label="일정 바로가기">
+      <a href="#dinner">월요일 저녁</a>
+      <a href="#coffee">커피 타임</a>
+      <a href="#tuesday">화요일 식사</a>
+    </nav>
+
+    <section id="dinner">
+      <h2>월요일 저녁 식사</h2>
+      <article class="card">
+        <p class="label">라카이 샌드파인에 먼저 들른 뒤 출발</p>
+        <h3>콩새장치찜 <span class="note">(구 형제장치찜)</span></h3>
+        <p>리조트에서 차량으로 약 10~15분</p>
+        <p>강원 강릉시 옥가로 45</p>
+      </article>
+    </section>
+
+    <section id="coffee">
+      <h2>저녁 커피 타임</h2>
+      <p>저녁 식사 후, 커피와 빵이나 디저트를 함께 즐길 수 있는 카페 네 곳입니다.</p>
+
+      <div class="grid">
+        <article class="card">
+          <p class="label">경포호수 · 숙소에서 차로 약 5분</p>
+          <h3>1. 테라로사 경포호수점</h3>
+          <p>스페셜티 드립 커피를 즐길 수 있는 곳입니다. 오후 9시 마감이어서 저녁 식사가 일찍 끝날 때 들르기 좋습니다.</p>
+          <dl>
+            <dt>월요일 영업</dt>
+            <dd>09:00~21:00 · 마지막 주문 20:30</dd>
+            <dt>좌석과 주차</dt>
+            <dd>넓고 차분한 실내. 매장과 인근 주차 공간을 이용할 수 있습니다.</dd>
+            <dt>간식</dt>
+            <dd>드립 커피와 곁들이기 좋은 빵과 디저트</dd>
+          </dl>
+          <a href="https://and.terarosa.com/store/3/detail">공식 매장 안내</a>
+        </article>
+
+        <article class="card">
+          <p class="label">안목해변 · 숙소에서 차로 약 10분</p>
+          <h3>2. 보사노바 커피 로스터스 강릉점</h3>
+          <p>안목해변 커피거리의 로스터리 카페입니다. 여러 층에 좌석이 있어 일행과 함께 들르기 좋은 후보입니다.</p>
+          <dl>
+            <dt>월요일 영업</dt>
+            <dd>08:00~22:00 · 마지막 주문 21:30</dd>
+            <dt>좌석과 주차</dt>
+            <dd>여러 층의 실내 좌석과 루프탑. 매장 앞 안목해변 공영주차장 이용.</dd>
+            <dt>간식</dt>
+            <dd>페이스트리, 케이크, 마늘빵 등 베이커리</dd>
+          </dl>
+          <a href="https://www.bncr.co.kr/branch/?bmode=view&amp;idx=4370567">공식 매장 안내</a>
+        </article>
+
+        <article class="card">
+          <p class="label">강문해변 · 숙소 가까이</p>
+          <h3>3. 346커피스토리</h3>
+          <p>강문해변 앞 3층 베이커리 카페입니다. 숙소에서의 이동 거리를 줄이고 싶을 때 둘러보기 좋습니다.</p>
+          <dl>
+            <dt>월요일 영업</dt>
+            <dd>08:30~22:00 · 마지막 주문은 매장 확인</dd>
+            <dt>좌석과 주차</dt>
+            <dd>넓은 실내와 여유 있는 테이블 간격. 매장 주차 공간 이용 가능.</dd>
+            <dt>간식</dt>
+            <dd>크루아상, 케이크, 구움과자와 여러 종류의 빵</dd>
+          </dl>
+          <a href="https://www.diningcode.com/profile.php?rid=saWJGU2oxX5e">매장 정보</a>
+        </article>
+
+        <article class="card">
+          <p class="label">안목해변 커피거리</p>
+          <h3>4. 에이엠브레드앤커피</h3>
+          <p>여러 층에 좌석이 있는 베이커리 카페입니다. 달지 않거나 짭짤한 빵을 고르고 싶을 때 좋은 후보입니다.</p>
+          <dl>
+            <dt>월요일 영업</dt>
+            <dd>공개 안내마다 마감 시간이 다릅니다. 23:45까지 영업하는지 방문 전에 확인하세요.</dd>
+            <dt>좌석과 주차</dt>
+            <dd>여러 층의 좌석. 인근 안목해변 공영주차장 이용 가능.</dd>
+            <dt>간식</dt>
+            <dd>먹물 치아바타, 명란바게트, 크림치즈 베이글 등</dd>
+          </dl>
+          <a href="https://www.diningcode.com/profile.php?rid=S3dlNdP7mm3n">매장 정보</a>
+        </article>
+      </div>
+
+      <p class="note">일행 10명이 함께 앉을 자리와 빵 재고는 출발 전에 매장에 확인하면 좋습니다.</p>
+
+      <div class="pick">
+        <h3>가고 싶은 카페 고르기</h3>
+        <p>한 곳을 고른 뒤 선택 문구를 단체 채팅방에 보내 주세요. 채팅방에서 가장 많이 선택한 곳으로 정합니다.</p>
+        <fieldset>
+          <legend class="label">카페 후보</legend>
+          <label><input type="radio" name="cafe" value="테라로사 경포호수점">테라로사 경포호수점</label>
+          <label><input type="radio" name="cafe" value="보사노바 커피 로스터스 강릉점">보사노바 커피 로스터스 강릉점</label>
+          <label><input type="radio" name="cafe" value="346커피스토리">346커피스토리</label>
+          <label><input type="radio" name="cafe" value="에이엠브레드앤커피">에이엠브레드앤커피</label>
+        </fieldset>
+        <label for="message">단체 채팅방에 보낼 문구</label>
+        <textarea id="message" rows="2" readonly placeholder="카페를 고르면 여기에 표시됩니다."></textarea>
+        <button id="copy" type="button">선택 문구 복사</button>
+        <p id="status" class="note" role="status"></p>
+      </div>
+    </section>
+
+    <section id="tuesday">
+      <h2>화요일 식사</h2>
+      <div class="grid">
+        <article class="card">
+          <p class="label">아침 · 거의 확정</p>
+          <h3>동화가든 본점</h3>
+          <p>가격 대비 무난한 초당순두부 아침 식사</p>
+          <p>강원 강릉시 초당순두부길77번길 15</p>
+        </article>
+        <article class="card">
+          <p class="label">점심</p>
+          <h3>황토물회</h3>
+          <p>물회 가격 참고 <strong>20,000~25,000원</strong><br>
+            성게미역국 <strong>12,000원부터</strong></p>
+          <p>강원 강릉시 사천면 진리해변길 73</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const message = document.getElementById('message');
+    const status = document.getElementById('status');
+
+    document.querySelectorAll('input[name="cafe"]').forEach(option => {
+      option.addEventListener('change', () => {
+        message.value = '월요일 저녁 카페 선택: ' + option.value;
+        status.textContent = '';
+      });
+    });
+
+    document.getElementById('copy').addEventListener('click', async () => {
+      if (!message.value) {
+        status.textContent = '먼저 카페 한 곳을 골라 주세요.';
+        return;
+      }
+
+      try {
+        await navigator.clipboard.writeText(message.value);
+        status.textContent = '복사했습니다. 단체 채팅방에 붙여넣어 주세요.';
+      } catch {
+        message.focus();
+        message.select();
+        status.textContent = '문구가 선택되었습니다. 복사해서 단체 채팅방에 보내 주세요.';
+      }
+    });
+  </script>
+</body>
+</html>
